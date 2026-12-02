@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(127, 147, 206);
+}
+
+#view {
+    background-color: beige;
+    width: 13rem;
+    height: 12rem;
+    border-radius: 0.4rem;
+    box-shadow: 0.4rem 0.4rem 0.4rem;
+}
+
+#loadBtn {
+    position: relative;
+    left: 4.5rem;
+    background-color: rgb(201, 170, 91);
+    color: azure;
+    border-radius: 0.3rem;
+    padding: 0.4rem;
+}

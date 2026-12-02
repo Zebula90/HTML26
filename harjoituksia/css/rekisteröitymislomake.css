@@ -3,10 +3,16 @@ body    {
     height: 100vh;
 }
 
+
+
 input   {
     width: 60%;
     background-color: azure;
     border-radius: 0.2rem;
+}
+
+input:focus-visible {
+    background-color: yellow;
 }
 
 #form   {
@@ -17,13 +23,18 @@ input   {
     border: 2px solid black;
     border-radius: 0.4rem;
     background-color: lightgrey;
-    width: 22%;
+    width: 18rem;
     padding: 0.4rem;
     box-shadow: 0.3rem 0.3rem 0.3rem;
 }
 
 #lähetä {
-    width: 60%;
+    
     background-color: azure;
     border-radius: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+#ehdot:focus-visible {
+    background-color: yellow;
 }

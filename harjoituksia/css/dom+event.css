@@ -1,0 +1,28 @@
+#form {
+    position: absolute;
+    left: 30%;
+    top: 10%;
+    background-color: silver;
+    width: 30%;
+    height: 10rem;
+}
+
+#addBtn {
+    position: relative;
+    left: 42%;
+    margin: 1rem;
+}
+
+#grid {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+#lista  {
+}
+
+fieldset {
+    background-color: azure;
+    margin: 0.5rem;
+    height: 25%;
+}
