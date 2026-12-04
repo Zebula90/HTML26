@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(247, 244, 244);
+}
+h1{
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: #526e99;
+    color: white;
+    width: 20rem;
+}
+
+form{
+    background-color: white;
+    padding: 1rem;
+    border: solid 1px skyblue;
+    width: fit-content;
+    min-width: 20rem;
+
+
+}
+label{
+    font-weight: 500;
+    display: block;
+    margin: 0.5rem 0;
+}
+input{
+    width: 10rem;
+}
+
+input:focus-visible, textarea:focus-visible, select:focus-visible{
+    background-color: #dde9f7;
+}
+
+input[type="checkbox"], input[type="radio"]{
+    width: 1rem;
+}
+
+#submit{
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #526e99;
+    color: whitesmoke;
+    border: none;
+    cursor: pointer;
+    &:hover{
+        background-color: #354766;
+    }
+    &:disabled{
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.form-group{
+    margin-bottom: 1.5rem;
+}

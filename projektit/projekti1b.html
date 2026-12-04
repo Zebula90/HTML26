@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Käyttäjäkysely</title>
+    <link rel="stylesheet" href="projekti1b.css">
+    <script src="projekti1b.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <span class="tag">PALAUTEKYSELY</span>
+            <h1 id="otsikko">Kerro meille itsestäsi!</h1>
+            <p id="kuvaus">
+                Haluamme kuulla mielipiteesi. Täytä alla oleva lomake,
+                niin voimme kehittää palveluamme entistä paremmaksi.
+            </p>
+        </header>
+
+        <form id="kyselylomake">
+
+            <
+            <div class="form-group">
+                <label id="nimisyotto" for="nimi">Koko nimesi</label>
+                <input
+                    type="text"
+                    id="nimi"
+                    name="nimi"
+                    placeholder="Esim. Matti Meikäläinen"
+                    minlength="3"
+                    required
+                >
+                <small>Kirjoita etu- ja sukunimesi.</small>
+            </div>
+
+        
+            <div class="form-group">
+                <label id="emailsyotto" for="email">Sähköpostiosoitteesi</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="esimerkki@email.com"
+                    required
+                >
+                <small>Anna toimiva sähköpostiosoite.</small>
+            </div>
+
+            
+            <div class="form-group">
+                <label id="ikasyotot" for="ika">Ikäsi</label>
+                <input
+                    type="number"
+                    id="ika"
+                    name="ika"
+                    placeholder="Esim. 25"
+                    min="15"
+                    max="100"
+                    required
+                >
+                <small>Ikä voi olla 15-100 vuotta.</small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="pudotus">Mikä kuvaa parhaiten nykyistä tilannettasi?</label>
+                <select id="pudotus" name="tilanne" required>
+                    <option value="" disabled selected>Valitse vaihtoehto</option>
+                    <option value="opiskelija">Opiskelija</option>
+                    <option value="tyossa">Työssäkäyvä</option>
+                    <option value="yrittaja">Yrittäjä</option>
+                    <option value="muu">Muu</option>
+                </select>
+            </div>
+
+            
+            <div class="form-group">
+                <p class="question">Kuinka usein käytät palveluamme?</p>
+
+                <label class="choice">
+                    <input type="radio" name="kayttotiheys" value="paivittain" required>
+                    Päivittäin
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="kayttotiheys" value="viikoittain">
+                    Viikoittain
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="kayttotiheys" value="harvoin">
+                    Harvoin
+                </label>
+            </div>
+
+            
+            <div class="form-group">
+                <p class="question">Mistä asioista olet kiinnostunut?</p>
+
+                <label class="choice">
+                    <input type="checkbox" name="kiinnostus" value="design">
+                    Design ja ulkoasu
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="kiinnostus" value="teknologia">
+                    Teknologia
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="kiinnostus" value="palvelut">
+                    Palvelut ja ominaisuudet
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="kiinnostus" value="kehitys">
+                    Kehitysideat
+                </label>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="kommentit">Haluatko antaa lisäkommentteja?</label>
+                <textarea
+                    id="kommentit"
+                    name="kommentit"
+                    rows="5"
+                    placeholder="Kirjoita ajatuksesi tähän..."
+                ></textarea>
+                
+            </div>
+
+            
+            <button type="submit" id="laheta">
+                Lähetä vastaukset
+            </button>
+
+        </form>
+
+    </main>
+
+    
+</body>
+</html>
